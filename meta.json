@@ -1,0 +1,22 @@
+{
+ "app": "確定申告はfreee 会計ソフト",
+ "domain": "freee.co.jp",
+ "page": "https://eddieatadapty.github.io/freee-flow-rebuild/",
+ "flows": [
+  {"channel": "Meta", "ad": "スマホ1つで完結", "headline": "Snap your receipts, answer ◯ or ✕, and your return is ready.", "paywall_opens_on": "their tax return with two of four steps ticked and the 15 March 2027 deadline", "note": "one receipt photo fills the 取引登録 form before any price"},
+  {"channel": "Meta", "ad": "気合いも頑張りもいらない", "headline": "No grit, no last-minute rush.", "paywall_opens_on": "the filing season from today to 15 March 2027", "note": "one card line booked in one tap in 自動で経理 before any price"},
+  {"channel": "Meta", "ad": "累積ダウンロード数日本一", "headline": "Not sure which app to pick? Start where most people do.", "paywall_opens_on": "★ 4.5 from 101,293 ratings and two reviews, Starter preselected for a side job", "note": "their income from sales minus the expenses they tap"}
+ ],
+ "prices": {"yearly": "¥26,800", "monthly": "¥3,280", "starter_yearly": "¥12,800", "starter_monthly": "¥1,960", "trial": "none", "source": "Japanese App Store in-app purchases (年額/月額スタンダードプラン, 年額/月額スタータープラン), 21 December 2026"},
+ "today": {"text": "every install from the three Meta videos meets the same first launch, whatever the video promised", "source": "audit_frames"},
+ "asks": ["Is this your first tax return?", "How do you pay for your work, mostly?", "How do you work?"],
+ "rebuild": "each Meta video opens its own first launch: its words first, one question, a first entry before the price, and a paywall that names their tax return",
+ "ideas": [
+  {"n": 1, "title": "Open on the ad’s promise", "screen": "Arrive", "outcome": "purchases +5–10%"},
+  {"n": 2, "title": "Ask one question, in your own ◯✕", "screen": "One question", "outcome": "purchases +5–10%"},
+  {"n": 3, "title": "A first win before any price", "screen": "First win", "outcome": "purchases +10–20%"},
+  {"n": 4, "title": "A paywall that names their tax return", "screen": "Paywall", "outcome": "purchases +5–15%"},
+  {"n": 5, "title": "Make the yearly saving plain", "screen": "Paywall", "outcome": "ARPU +5–10%"}
+ ],
+ "outcome": {"purchases": "+10–20%", "arpu": "+5–10%"}
+}
